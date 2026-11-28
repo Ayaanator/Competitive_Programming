@@ -75,15 +75,15 @@ void solve() {
 
   while(ctr < biggest) {
     int smallest = findSmallest(arr, mn[ctr].second, ctr);
-    for(int i = 0; i < arr[smallest].size(); i++) {
+    for(int i = ctr; i < arr[smallest].size(); i++) {
       ans[i] = arr[smallest][i];
       ctr++;
     } 
 
-    for(auto c : mn[ctr].second) {
-      if(arr[c].size() < biggest) used[c] = true;
-    }
+    used[smallest] = true;
   }
+
+  //cout << "DEBUG\n";
 
   for(auto c : ans) {
     cout << c << " ";
@@ -97,6 +97,7 @@ int main() {
   cin >> t;
   while(t--) {
     solve();
+    used.assign(3 * 1e5, false);
   }
 
   return 0;
