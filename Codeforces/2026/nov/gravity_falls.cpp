@@ -1,4 +1,4 @@
-// https://codeforces.com/problemset/problem/1840/E
+// https://codeforces.com/contest/2148/problem/F
 
 #include <bits/stdc++.h>
 
@@ -91,9 +91,6 @@ void solve() {
 
   cout << "\n";
 }
-// 3 7 1 5 2 3
-// 4 3 1 5 2 4
-// 2 9 7
 
 int main() {
   int t;
