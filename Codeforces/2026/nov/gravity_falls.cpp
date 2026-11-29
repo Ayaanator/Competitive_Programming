@@ -41,7 +41,7 @@ int findSmallest(vector<vector<int>>& a, vector<int>& candidates, int idx) {
 }
 
 void solve() {
-  vector<pair<int, vector<int>>> mn(3 * 1e5, {3 * 1e5, {}});
+  vector<pair<int, vector<int>>> mn(3 * 1e5, {(int)(3 * 1e5), {}});
   vector<vector<int>> arr;
   int n = 0;
   cin >> n;
