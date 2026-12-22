@@ -6,6 +6,7 @@ using namespace std;
 class Solution {
 public:
     int validSubarraySize(vector<int>& nums, int threshold) {
-        return 1;
+      priority_queue<int, vector<int>, greater<int>> pq;
+       
     }
 };
