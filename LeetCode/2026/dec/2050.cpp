@@ -10,8 +10,8 @@ public:
       vector<int> indegree(n, 0);
 
       for(auto x : relations) {
-        adj[x[0]].push_back(x[1]);
-        indegree[x[1]]++;
+        adj[x[0] - 1].push_back(x[1] - 1);
+        indegree[x[1] - 1]++;
       }
 
       queue<int> q;
@@ -31,6 +31,16 @@ public:
         }
       }
 
-      
+      vector<int> dist = time;
+      int mx = -1;
+
+      for (int u : topo) {
+        mx = max(mx, dist[u]);
+        for (int x : adj[u]) {
+          dist[x] = max(dist[x], dist[u] + time[x]);
+        }
+      }
+
+      return mx;
     }
 };
